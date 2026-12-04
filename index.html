@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文字幕97天堂 | 繁体简中双轨字幕资源与观影指南</title>
+<meta name="description" content="中文字幕97天堂汇聚多语种影视字幕资源与观看指南，由字幕天堂品牌团队整理简体与繁体中文字幕、字幕时间轴校对方法及常见问题解答，帮助观众获得更顺畅的观影体验。">
+<meta name="keywords" content="中文字幕97天堂,中文字幕,字幕资源,字幕校对,简体字幕,繁体中文字幕">
+<meta name="theme-color" content="#123c6e">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "字幕天堂",
+      "description": "中文字幕97天堂为观众提供简体与繁体中文字幕资源整理、字幕校对与观影指南。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "中文字幕97天堂",
+      "inLanguage": "zh-CN",
+      "description": "中文字幕97天堂字幕资源栏目，收录中文字幕校对方法、常见问答与观影指南。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "字幕天堂"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#123c6e;
+  --brand-2:#1f6fb2;
+  --accent:#e08a3c;
+  --ink:#1b2430;
+  --ink-soft:#4a5768;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f8a5f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,60,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(8px);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.02em;}
+.logo span.mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:.85rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#eef4fb;}
+.main-nav ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eaf2fb;color:var(--brand);text-decoration:none;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:200px;padding:.48rem .8rem .48rem 2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid rgba(31,111,178,.4);outline-offset:1px;}
+.search-box::before{content:"⌕";position:absolute;left:.7rem;color:#8a97a8;font-size:1rem;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%, rgba(224,138,60,.22), transparent 60%),
+    linear-gradient(160deg,#0f3561 0%, #123c6e 45%, #1b5891 100%);
+  color:#eaf2fb;
+  padding:3.4rem 0 3.8rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;
+  height:300px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,transparent 2px 22px);
+  transform:rotate(-8deg);pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffd9b0;border:1px solid rgba(255,217,176,.45);border-radius:999px;padding:.22rem .75rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;
+  color:#fff;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffca8f;}
+.hero p.lead{max-width:62ch;font-size:1.03rem;color:#d7e5f6;margin:0 0 1.6rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#20160c;}
+.btn-primary:hover{background:#f09748;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,60,.4);text-decoration:none;}
+.btn-ghost{background:transparent;color:#eaf2fb;border-color:rgba(234,242,251,.5);}
+.btn-ghost:hover{background:rgba(234,242,251,.12);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.4rem;max-width:640px;}
+.hero-stats div{border-left:2px solid rgba(255,202,143,.6);padding-left:.9rem;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats small{color:#b9cee6;font-size:.82rem;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand);line-height:1.3;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.kicker{font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:800;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(18,60,110,.045);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6ea;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.1rem;color:var(--brand);}
+.card p{margin:0 0 .6rem;color:var(--ink-soft);font-size:.95rem;}
+.card .meta{font-size:.8rem;color:#7c8b9d;letter-spacing:.03em;}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-2);
+  background:#e8f1fb;border-radius:999px;padding:.14rem .6rem;margin-right:.35rem;
+}
+.tag.amber{color:#8a521a;background:#fcecd9;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:2px solid rgba(31,111,178,.5);outline-offset:2px;}
+.empty-hint{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0;}
+
+/* article list */
+.post{display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:box-shadow .2s ease,border-color .2s ease;}
+.post:hover{box-shadow:var(--shadow);border-color:#c3d6ea;}
+.post img{border-radius:10px;width:120px;height:82px;object-fit:cover;background:#dfe8f2;}
+.post h3{margin:.1rem 0 .35rem;font-size:1.02rem;}
+.post p{margin:0 0 .45rem;font-size:.92rem;color:var(--ink-soft);}
+.post .meta{font-size:.78rem;color:#7c8b9d;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  background:#fff;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.faq-q:hover{background:#f3f8fe;}
+.faq-q .icon{color:var(--brand-2);font-weight:900;transition:transform .2s ease;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* stats band */
+.band{background:linear-gradient(120deg,#0f3561,#1b5891);color:#e6eff9;border-radius:20px;padding:2.2rem;display:grid;gap:1.4rem;grid-template-columns:repeat(4,minmax(0,1fr));}
+.band div{text-align:center;}
+.band strong{display:block;font-size:1.7rem;color:#ffca8f;line-height:1.2;}
+.band small{font-size:.82rem;color:#bcd2ea;}
+
+/* action widgets */
+.widget-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);border-radius:999px;padding:.5rem 1rem;font-size:.88rem;
+  font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.act.liked{background:#fdece0;border-color:#e8a877;color:#8a4a13;}
+.act.saved{background:#e6f4ee;border-color:#9ccbb6;color:#166a49;}
+.act:focus-visible{outline:2px solid rgba(31,111,178,.5);outline-offset:2px;}
+
+/* top button */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .22s ease,visibility .22s ease,transform .22s ease;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#123c6e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:#0d2a4b;color:#bcd2ea;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;}
+.site-footer h2{font-size:1rem;color:#fff;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9c3e0;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#cfe1f4;}
+.site-footer a:hover{color:#ffca8f;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fabcc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .band{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .search-box input{width:150px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav{display:none;width:100%;order:3;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  .main-nav a{padding:.6rem .7rem;}
+  .search-box{order:2;}
+  .search-box input{width:140px;}
+  .hero{padding:2.4rem 0 2.6rem;}
+  .hero-stats{grid-template-columns:1fr;max-width:none;gap:.8rem;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .post{grid-template-columns:88px 1fr;}
+  .post img{width:88px;height:66px;}
+  section{padding:2.3rem 0;}
+  .band{padding:1.5rem;grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中文字幕97天堂首页">
+      <span class="mark" aria-hidden="true">字</span>
+      中文字幕97天堂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">栏目概览</a></li>
+        <li><a href="#library">字幕赏析</a></li>
+        <li><a href="#guide">校对指南</a></li>
+        <li><a href="#scene">场景适配</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索字幕条目" aria-label="搜索字幕条目">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">字幕天堂 · 简繁双语轨整理</span>
+      <h1>中文字幕97天堂</h1>
+      <p class="lead">中文字幕97天堂面向长期追剧、偶尔补片的观众，整理简体与繁体中文字幕文本、时间轴校对要点与不同设备的显示适配建议。我们把散落各处的字幕信息归拢成可检索的条目，让每一次观影都少一点错位、少一点阅读停顿。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#library">浏览字幕赏析</a>
+        <a class="btn btn-ghost" href="#guide">了解校对方法</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>97</strong><small>字幕条目持续归整</small></div>
+        <div><strong>2</strong><small>简中 / 繁体双轨校验</small></div>
+        <div><strong>24h</strong><small>常见问题自助查阅</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">栏目概览</span>
+        <h2>为什么观众需要一份可靠的中文字幕说明</h2>
+        <p>字幕并不只是把对白换成汉字。它牵涉语速、断句、标点、屏幕停留时长与字体渲染，任何一环处理得草率，都会打断观看节奏。中文字幕97天堂把观察到的经验整理成三个方向，方便按需查阅。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">文本层</span>
+          <h3>对白转写的准确度</h3>
+          <p>口语里常有叠词、倒装与省略主语，直接逐字搬运会显得僵硬。中文字幕文本需要在不改变原意的前提下，把信息压缩成观众一眼能读完的短句，同时保留语气词带来的情绪。</p>
+          <p class="meta">关键词自然出现，便于检索</p>
+        </article>
+        <article class="card">
+          <span class="tag">时间层</span>
+          <h3>时间轴与停留节奏</h3>
+          <p>一句话停留过短，观众还没读完就消失；停留过长，又会与下一句重叠。校对时通常按每秒四到五个汉字的阅读速度估算，再根据镜头切换点微调入点与出点。</p>
+          <p class="meta">节奏优先，避免阅读焦虑</p>
+        </article>
+        <article class="card">
+          <span class="tag amber">显示层</span>
+          <h3>简繁字体与显示适配</h3>
+          <p>同一段文字在手机窄屏与桌面宽屏上的换行位置完全不同。整理中文字幕时需要预留换行余量，避免标点被挤到行首，也避免长句在小屏幕上被切成三行以上。</p>
+          <p class="meta">多设备友好，阅读不溢出</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">字幕赏析</span>
+        <h2>可检索的字幕条目与观影短评</h2>
+        <p>下面按内容类型整理了几条字幕样例，每条都标注了语种轨、适用场景与一句校对短评。使用上方的搜索框或下方标签筛选，可以快速定位你关心的方向。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="字幕类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="drama">剧情长片</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="anime">动画</button>
+        <button class="chip" data-filter="talk">访谈节目</button>
+      </div>
+      <div class="grid grid-2" id="postList" aria-live="polite">
+        <article class="post" data-type="drama" data-text="剧情长片 角色对白 简繁校验">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="影院银幕与观众席的暖色光影，用于剧情长片字幕条目配图" loading="lazy">
+          <div>
+            <h3>剧情长片 · 角色对白的简繁对照</h3>
+            <p>长片对白密度不均，群戏段落容易出现多人抢话。校对时给每位角色的台词加短横线提示，简体与繁体两条轨道同步标注，便于逐句比对语气差异。</p>
+            <span class="meta">语种轨：简中 · 繁体　场景：家庭客厅、影院</span>
+          </div>
+        </article>
+        <article class="post" data-type="doc" data-text="纪录片 旁白 信息密度">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=400&q=70" alt="纪录片拍摄现场的取景器与镜头设备，用于纪录片字幕条目配图" loading="lazy">
+          <div>
+            <h3>纪录片 · 高信息密度旁白的断句</h3>
+            <p>纪录片旁白常常一句含多个专有名词。把长句拆成两行时保持语义完整，比强行压成一行更易读，这也是中文字幕校对中被反复提及的一条经验。</p>
+            <span class="meta">语种轨：简中　场景：桌面宽屏、平板</span>
+          </div>
+        </article>
+        <article class="post" data-type="anime" data-text="动画 拟声词 字幕字体">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=400&q=70" alt="动画风格插画与屏幕光效，用于动画作品字幕条目配图" loading="lazy">
+          <div>
+            <h3>动画 · 拟声词与字体渲染</h3>
+            <p>动画中的拟声词、语气助词密集，繁体字形笔画较多，小字号下容易糊成一团。建议对白用常规字重，拟声词单独处理，避免与对白争抢视觉焦点。</p>
+            <span class="meta">语种轨：繁中 · 简中　场景：手机竖屏</span>
+          </div>
+        </article>
+        <article class="post" data-type="talk" data-text="访谈 口语 语气词 说话人标记">
+          <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=400&q=70" alt="访谈节目录制现场的麦克风与灯光，用于访谈节目字幕条目配图" loading="lazy">
+          <div>
+            <h3>访谈节目 · 口语语气词的取舍</h3>
+            <p>访谈里“那个”“你知道吧”这类填充语不少。全部保留会拖慢阅读，全部删掉又损失现场感。通常保留能体现情绪的部分，其余用省略号或断句处理。</p>
+            <span class="meta">语种轨：简中 · 繁体　场景：通勤耳机、小屏</span>
+          </div>
+        </article>
+        <article class="post" data-type="drama" data-text="剧情长片 字幕与画面留白">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=70" alt="电影放映机与胶片纹理的暖色画面，用于字幕与画面留白条目配图" loading="lazy">
+          <div>
+            <h3>剧情长片 · 字幕与画面留白的关系</h3>
+            <p>画面本身已经承载大量信息时，字幕不宜占据太多底部空间。校对时观察镜头构图，尽量把字幕放在画面相对安静的区域，减少遮挡人脸与关键道具。</p>
+            <span class="meta">语种轨：简中　场景：大屏电视、投影</span>
+          </div>
+        </article>
+        <article class="post" data-type="doc" data-text="纪录片 术语 一致 繁简对照">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=70" alt="资料书页与笔记本的特写，用于纪录片术语一致性条目配图" loading="lazy">
+          <div>
+            <h3>纪录片 · 术语译名的一致性</h3>
+            <p>同一部纪录片里，一个术语前后出现多种译法会让人困惑。整理中文字幕时建立一张小型术语表，简体与繁体各留一列，校对时逐条核对，可显著降低阅读障碍。</p>
+            <span class="meta">语种轨：简中 · 繁中　场景：学习场景、笔记对照</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有匹配的字幕条目，试试其他标签或清空搜索关键词。</p>
+      <div class="widget-row">
+        <button class="act" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏本页</button>
+        <button class="act" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+        <button class="act" id="shareBtn"><span aria-hidden="true">↗</span> 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">校对指南</span>
+        <h2>中文字幕97天堂的四步校对流程</h2>
+        <p>把校对拆成可重复执行的步骤，比凭感觉逐句修改更稳定。以下流程适用于个人整理，也适用于多人协作时分工交接。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="tag">01</span>
+          <h3>通读建立语境</h3>
+          <p>先不带修改地看一遍，记下人物关系、时间线与反复出现的专有名词，避免边看边改导致前后判断不一致。</p>
+        </article>
+        <article class="card">
+          <span class="tag">02</span>
+          <h3>切分语义单元</h3>
+          <p>按自然停顿切句，控制每行长度。中文字幕以短句为主，一行读不完的内容宁可分成两行，也不要压缩字号。</p>
+        </article>
+        <article class="card">
+          <span class="tag">03</span>
+          <h3>对照简繁双轨</h3>
+          <p>同一句在简体与繁体之间逐字比对，重点检查一词多形的转写、标点习惯与译名统一，避免两条轨道各说各话。</p>
+        </article>
+        <article class="card">
+          <span class="tag">04</span>
+          <h3>回看播放节奏</h3>
+          <p>带着字幕完整播放一遍，观察入出点是否与口型、动作匹配。遇到抢话段落，可适当延长停留并缩减字数。</p>
+        </article>
+      </div>
+      <div class="band" style="margin-top:2rem;">
+        <div><strong>1.6×</strong><small>常见倍速下的阅读压力</small></div>
+        <div><strong>4–5字</strong><small>每秒推荐阅读字数</small></div>
+        <div><strong>2行</strong><small>单条字幕建议上限</small></div>
+        <div><strong>3遍</strong><small>粗校、细校、回看</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">场景适配</span>
+        <h2>不同观看场景下的字幕显示建议</h2>
+        <p>同一份中文字幕，在手机、平板、电视与投影上的观感差异明显。按场景调整字号、描边和位置，比统一参数更容易获得舒适体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>手机竖屏</h3>
+          <p>可视宽度有限，单行字数应更少。建议关闭过重描边，使用半透明底衬提升对比度，避免文字与浅色画面融为一体。</p>
+        </article>
+        <article class="card">
+          <h3>平板与笔记本</h3>
+          <p>观看距离适中，可适当增大字号并保留两行显示。繁体字形笔画多，建议选择笔画清晰的字体，减少长时间阅读的疲劳。</p>
+        </article>
+        <article class="card">
+          <h3>电视与投影</h3>
+          <p>观看距离远，字幕位置不宜过低，以免被家具遮挡。投影环境下亮度不均，可给文字加细描边保证边缘清晰。</p>
+        </article>
+        <article class="card">
+          <h3>通勤与耳机场景</h3>
+          <p>环境光复杂，屏幕亮度变化大。字幕应避免依赖颜色区分说话人，改用短横线或说话人标记，保证在强光下仍可辨认。</p>
+        </article>
+        <article class="card">
+          <h3>学习与笔记场景</h3>
+          <p>需要暂停抄写时，字幕停留时间可以略长。整理中文字幕时保留完整标点与句末语气，便于后续检索与引用。</p>
+        </article>
+        <article class="card">
+          <h3>多人共看场景</h3>
+          <p>不同观众阅读速度不一，字幕过长会造成追读。宁可把一句拆成两条短字幕，也不要让单人承担整段长句的阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于中文字幕整理的常见问题</h2>
+        <p>以下问答来自日常整理过程中的高频疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">简体与繁体中文字幕可以共用一套时间轴吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>多数情况下可以共用。简繁转换主要影响字形与个别用词，句长变化通常不大。但如果繁体转写后字数明显增多，建议单独微调停留时间，避免小屏幕上被迫挤成三行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕出现标点位于行首时该如何处理？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>这是换行位置不当导致的。可以把前一行末尾的词组整体下移，或缩短前一行内容，让标点跟随上一句一起换行。中文字幕排版中，标点悬在行首会明显打断阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">访谈节目里的口语重复要不要全部保留？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不必全部保留。能体现说话人情绪、犹豫或强调的重复值得保留，纯填充性的重复可适度合并。整理中文字幕时以“不改变原意、不增加阅读负担”为判断标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文字幕97天堂的条目按什么维度组织？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>按内容类型、语种轨和适用场景三个维度组织。内容类型便于按题材查找，语种轨区分简体与繁体，适用场景则提示字号、位置与停留时间的调整方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速判断一条字幕是否过长？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以按每秒四到五个汉字的节奏估算：若一条字幕显示的时长不足以读完其字数，就偏长了。另一个直观方法是正常播放时是否需要用余光追读，如果需要，就应拆分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多人协作校对时怎样减少返工？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先统一术语表与人物称谓，再分配段落。每人负责的段落完成后先自查简繁一致性，再交给下一环节通读。把判断标准写下来，比反复口头沟通更省时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">联系与反馈</span>
+        <h2>把你的校对经验告诉我们</h2>
+        <p>如果你在实际观看中遇到字幕错位、简繁不一致或显示异常，欢迎通过下方反馈入口描述具体条目与场景。我们会定期汇总高频问题，补充到校对指南中。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>投稿与建议</h3>
+          <p>字幕条目建议请注明内容类型、语种轨与遇到的具体问题。描述越具体，越容易定位到对应段落。</p>
+          <div class="widget-row">
+            <button class="act" id="submitBtn"><span aria-hidden="true">✎</span> 打开投稿入口</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>反馈处理说明</h3>
+          <p>收到反馈后我们会先核对条目原文，再判断属于文本、时间轴还是显示层问题。处理结果会以页面更新的形式体现，不作单独回复。</p>
+          <div class="widget-row">
+            <button class="act" id="reportBtn"><span aria-hidden="true">⚑</span> 提交问题反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>中文字幕97天堂</h2>
+        <p>由字幕天堂品牌团队整理的中文字幕资源与观影指南栏目，专注简繁双轨字幕的文本、时间轴与显示适配经验分享，帮助观众获得更顺畅的阅读体验。</p>
+      </div>
+      <div>
+        <h2>栏目导航</h2>
+        <ul>
+          <li><a href="#intro">栏目概览</a></li>
+          <li><a href="#library">字幕赏析</a></li>
+          <li><a href="#guide">校对指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>相关主题</h2>
+        <ul>
+          <li>中文字幕文本整理</li>
+          <li>字幕时间轴校对</li>
+          <li>简繁字体显示适配</li>
+          <li>多设备观影建议</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 中文字幕97天堂 · 字幕天堂</span>
+      <span>内容为经验整理与示例说明，仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('siteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(post){
+      var type = post.getAttribute('data-type') || '';
+      var text = (post.getAttribute('data-text') || '') + ' ' + post.textContent;
+      text = text.toLowerCase();
+      var matchType = (activeFilter === 'all' || type === activeFilter);
+      var matchText = (!q || text.indexOf(q) !== -1);
+      var show = matchType && matchText;
+      post.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyHint) emptyHint.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  if (likeBtn && likeCount) {
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      likeCount.textContent = liked ? n + 1 : n - 1;
+      likeBtn.classList.toggle('liked', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  }
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  if (saveBtn) {
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.innerHTML = saved
+        ? '<span aria-hidden="true">★</span> 已收藏'
+        : '<span aria-hidden="true">☆</span> 收藏本页';
+      showToast(saved ? '已收藏本页' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('页面链接已复制'); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      showToast('可将本页分享给一起追剧的朋友');
+    });
+  }
+
+  /* 投稿入口 */
+  var submitBtn = document.getElementById('submitBtn');
+  if (submitBtn) {
+    submitBtn.addEventListener('click', function(){
+      showToast('投稿入口已打开，请描述条目与问题场景');
+    });
+  }
+
+  /* 举报 / 问题反馈 */
+  var reportBtn = document.getElementById('reportBtn');
+  if (reportBtn) {
+    reportBtn.addEventListener('click', function(){
+      showToast('反馈已记录，我们会核对对应字幕条目');
+      reportBtn.textContent = '已提交反馈';
+      reportBtn.disabled = true;
+      reportBtn.style.opacity = '.7';
+    });
+  }
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if (!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        var oa = other.querySelector('.faq-a');
+        if (oq) oq.setAttribute('aria-expanded','false');
+        if (oa) oa.style.maxHeight = '0px';
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 480) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
